@@ -1,0 +1,6 @@
+streamlit>=1.49
+pandas>=2.2
+plotly>=5.22
+python-dotenv>=1.0
+# Optional: uncomment below if enabling JOB_PROVIDER_ENABLED=True for Youth4work MCP
+# mcp>=1.9,<2
