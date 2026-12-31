@@ -1,0 +1,9 @@
+{
+  "source_name": "JobPulse synthetic sample",
+  "source_reference": "data/make_sample.py",
+  "collection_date": "2026-12-28",
+  "coverage": "4 Indian cities, 3 roles (fictional)",
+  "period": "Oct-Nov 2026 (fictional)",
+  "licence": "Generated for this project",
+  "data_type": "sample"
+}

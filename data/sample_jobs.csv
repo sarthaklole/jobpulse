@@ -1,0 +1,121 @@
+source_id,title,description,company,industry,city,state,salary_min,salary_max,salary_period,currency,experience_min,experience_max,job_type,work_mode,posted_date,source_url,skills
+S001,Data Analyst,Sample listing for a Data Analyst.,Sample Company A,Software,Bangalore,Karnataka,600000,900000,annual,INR,3,5,Full-time,,2026-11-03,,SQL;Excel;powerbi;Statistics;Python
+S002,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company A,Software,Pune,Maharashtra,850000,1150000,annual,INR,4,6,Full-time,Remote,2026-10-10,,React;nodejs;JavaScript;REST APIs;SQL
+S003,Data Analyst,Sample listing for a Data Analyst.,Sample Company B,Software,Bangalore,Karnataka,725000,1025000,annual,INR,4,6,Internship,Remote,2026-10-20,,Python;SQL;Excel;powerbi;Statistics
+S004,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company D,Software,Mumbai,Maharashtra,,,,,5,7,Full-time,Hybrid,2026-10-19,,REST APIs;SQL;nodejs;JavaScript
+S005,Data Analyst,Sample listing for a Data Analyst.,Sample Company F,Software,Mumbai,Maharashtra,675000,975000,annual,INR,2,4,Full-time,,2026-11-02,,SQL;powerbi;Statistics
+S006,Java Developer,Sample listing for a Java Developer.,Sample Company B,Software,Pune,Maharashtra,825000,1125000,annual,INR,4,6,Full-time,Onsite,2026-11-23,,Git;REST;SQL;springboot
+S007,Java Developer,Sample listing for a Java Developer.,Sample Company A,Software,Pune,Maharashtra,400000,700000,annual,INR,0,2,Full-time,Onsite,2026-10-20,,REST;SQL;Git;springboot;Java
+S008,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company H,Software,Mumbai,Maharashtra,,,,,0,2,Full-time,Hybrid,2026-11-13,,nodejs;SQL;REST APIs
+S009,Java Developer,Sample listing for a Java Developer.,Sample Company D,Software,Hyderabad,Telangana,,,,,1,3,Full-time,Remote,2026-10-05,,REST;SQL;Git;springboot
+S010,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company C,Software,Bangalore,Karnataka,,,,,0,2,Full-time,Onsite,2026-11-05,,JavaScript;REST APIs;React
+S011,Java Developer,Sample listing for a Java Developer.,Sample Company A,Software,Pune,Maharashtra,750000,1050000,annual,INR,3,5,Full-time,Remote,2026-10-15,,Java;REST;SQL;springboot
+S012,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company D,Software,Pune,Maharashtra,500000,800000,annual,INR,2,4,Internship,,2026-10-21,,nodejs;React;REST APIs;SQL;JavaScript
+S013,Data Analyst,Sample listing for a Data Analyst.,Sample Company H,Software,Hyderabad,Telangana,825000,1125000,annual,INR,4,6,Full-time,Remote,2026-10-04,,powerbi;Statistics;Python
+S014,Java Developer,Sample listing for a Java Developer.,Sample Company A,Software,Hyderabad,Telangana,900000,1200000,annual,INR,5,7,Internship,Onsite,2026-10-23,,springboot;Java;REST;Git;SQL
+S015,Data Analyst,Sample listing for a Data Analyst.,Sample Company D,Software,Hyderabad,Telangana,,,,,1,3,Full-time,Hybrid,2026-10-17,,Statistics;Excel;powerbi;SQL;Python
+S016,Data Analyst,Sample listing for a Data Analyst.,Sample Company H,Software,Hyderabad,Telangana,,,,,5,7,Contract,Onsite,2026-11-03,,powerbi;Excel;SQL;Python
+S017,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company F,Software,Pune,Maharashtra,575000,875000,annual,INR,1,3,Contract,Remote,2026-10-13,,SQL;React;nodejs
+S018,Java Developer,Sample listing for a Java Developer.,Sample Company G,Software,Bangalore,Karnataka,650000,950000,annual,INR,3,5,Contract,Remote,2026-10-06,,SQL;Java;Git;springboot;REST
+S019,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company F,Software,Pune,Maharashtra,,,,,1,3,Full-time,Hybrid,2026-10-01,,REST APIs;SQL;JavaScript
+S020,Java Developer,Sample listing for a Java Developer.,Sample Company D,Software,Pune,Maharashtra,750000,1050000,annual,INR,4,6,Full-time,Hybrid,2026-11-09,,springboot;Java;Git
+S021,Java Developer,Sample listing for a Java Developer.,Sample Company C,Software,Mumbai,Maharashtra,,,,,1,3,Internship,Remote,2026-11-25,,REST;Git;SQL;Java
+S022,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company A,Software,Pune,Maharashtra,450000,750000,annual,INR,1,3,Full-time,Hybrid,2026-11-02,,React;REST APIs;nodejs;JavaScript;SQL
+S023,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company D,Software,Mumbai,Maharashtra,,,,,4,6,Contract,Onsite,2026-11-17,,SQL;JavaScript;REST APIs
+S024,Java Developer,Sample listing for a Java Developer.,Sample Company G,Software,Mumbai,Maharashtra,775000,1075000,annual,INR,4,6,Full-time,,2026-11-11,,Git;springboot;REST;Java
+S025,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company C,Software,Bangalore,Karnataka,625000,925000,annual,INR,3,5,Full-time,Hybrid,2026-11-08,,React;nodejs;JavaScript;SQL
+S026,Java Developer,Sample listing for a Java Developer.,Sample Company F,Software,Pune,Maharashtra,775000,1075000,annual,INR,3,5,Full-time,Hybrid,2026-11-11,,springboot;Git;SQL;REST;Java
+S027,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company B,Software,Hyderabad,Telangana,425000,725000,annual,INR,0,2,Full-time,Hybrid,2026-10-03,,React;SQL;nodejs;JavaScript
+S028,Data Analyst,Sample listing for a Data Analyst.,Sample Company C,Software,Hyderabad,Telangana,350000,650000,annual,INR,0,2,Internship,,2026-11-03,,powerbi;Excel;Python
+S029,Data Analyst,Sample listing for a Data Analyst.,Sample Company B,Software,Pune,Maharashtra,850000,1150000,annual,INR,5,7,Full-time,Remote,2026-10-03,,Excel;SQL;Statistics
+S030,Data Analyst,Sample listing for a Data Analyst.,Sample Company D,Software,Pune,Maharashtra,600000,900000,annual,INR,3,5,Full-time,Hybrid,2026-11-02,,powerbi;Excel;Statistics;SQL;Python
+S031,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company C,Software,Bangalore,Karnataka,600000,900000,annual,INR,2,4,Full-time,Onsite,2026-10-09,,JavaScript;SQL;REST APIs
+S032,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company G,Software,Pune,Maharashtra,375000,675000,annual,INR,0,2,Contract,,2026-11-17,,SQL;React;JavaScript
+S033,Data Analyst,Sample listing for a Data Analyst.,Sample Company A,Software,Bangalore,Karnataka,525000,825000,annual,INR,1,3,Full-time,Onsite,2026-11-06,,Python;powerbi;Statistics;SQL;Excel
+S034,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company H,Software,Pune,Maharashtra,,,,,5,7,Full-time,Hybrid,2026-11-15,,JavaScript;nodejs;REST APIs;SQL;React
+S035,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company F,Software,Hyderabad,Telangana,,,,,2,4,Full-time,Remote,2026-11-13,,JavaScript;nodejs;React;SQL;REST APIs
+S036,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company C,Software,Mumbai,Maharashtra,575000,875000,annual,INR,2,4,Full-time,Remote,2026-11-01,,React;JavaScript;REST APIs
+S037,Data Analyst,Sample listing for a Data Analyst.,Sample Company E,Software,Hyderabad,Telangana,875000,1175000,annual,INR,5,7,Contract,Hybrid,2026-10-27,,Python;powerbi;Statistics;Excel;SQL
+S038,Java Developer,Sample listing for a Java Developer.,Sample Company A,Software,Mumbai,Maharashtra,,,,,5,7,Full-time,Hybrid,2026-11-04,,Git;Java;SQL;REST;springboot
+S039,Data Analyst,Sample listing for a Data Analyst.,Sample Company H,Software,Mumbai,Maharashtra,700000,1000000,annual,INR,4,6,Full-time,Remote,2026-10-24,,Statistics;Python;powerbi;Excel;SQL
+S040,Java Developer,Sample listing for a Java Developer.,Sample Company H,Software,Mumbai,Maharashtra,,,,,2,4,Full-time,,2026-10-16,,springboot;Git;SQL
+S041,Java Developer,Sample listing for a Java Developer.,Sample Company E,Software,Hyderabad,Telangana,375000,675000,annual,INR,0,2,Internship,Hybrid,2026-10-16,,SQL;Git;REST
+S042,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company H,Software,Mumbai,Maharashtra,525000,825000,annual,INR,2,4,Full-time,Remote,2026-10-10,,SQL;JavaScript;REST APIs;nodejs;React
+S043,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company B,Software,Mumbai,Maharashtra,400000,700000,annual,INR,0,2,Internship,Remote,2026-10-24,,SQL;JavaScript;nodejs;React;REST APIs
+S044,Java Developer,Sample listing for a Java Developer.,Sample Company H,Software,Hyderabad,Telangana,550000,850000,annual,INR,2,4,Full-time,,2026-10-06,,Git;SQL;Java;springboot;REST
+S045,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company B,Software,Mumbai,Maharashtra,975000,1275000,annual,INR,5,7,Full-time,Remote,2026-11-25,,nodejs;SQL;REST APIs;JavaScript;React
+S046,Data Analyst,Sample listing for a Data Analyst.,Sample Company G,Software,Mumbai,Maharashtra,,,,,0,2,Internship,Remote,2026-11-14,,Excel;Statistics;Python;SQL;powerbi
+S047,Data Analyst,Sample listing for a Data Analyst.,Sample Company F,Software,Pune,Maharashtra,525000,825000,annual,INR,2,4,Full-time,Onsite,2026-11-01,,Excel;Python;SQL;powerbi;Statistics
+S048,Java Developer,Sample listing for a Java Developer.,Sample Company C,Software,Mumbai,Maharashtra,,,,,4,6,Contract,Onsite,2026-11-02,,REST;Git;SQL
+S049,Java Developer,Sample listing for a Java Developer.,Sample Company G,Software,Bangalore,Karnataka,575000,875000,annual,INR,1,3,Contract,Hybrid,2026-11-16,,SQL;Git;REST;springboot
+S050,Java Developer,Sample listing for a Java Developer.,Sample Company D,Software,Mumbai,Maharashtra,350000,650000,annual,INR,0,2,Full-time,Onsite,2026-11-14,,springboot;REST;SQL
+S051,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company D,Software,Bangalore,Karnataka,425000,725000,annual,INR,1,3,Full-time,,2026-11-14,,React;JavaScript;REST APIs;nodejs;SQL
+S052,Java Developer,Sample listing for a Java Developer.,Sample Company F,Software,Bangalore,Karnataka,700000,1000000,annual,INR,3,5,Full-time,Hybrid,2026-10-09,,REST;SQL;Git
+S053,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company H,Software,Mumbai,Maharashtra,775000,1075000,annual,INR,3,5,Internship,,2026-10-03,,React;nodejs;REST APIs;SQL
+S054,Data Analyst,Sample listing for a Data Analyst.,Sample Company B,Software,Mumbai,Maharashtra,,,,,3,5,Contract,,2026-10-18,,Python;Statistics;Excel
+S055,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company E,Software,Pune,Maharashtra,475000,775000,annual,INR,1,3,Internship,,2026-10-04,,JavaScript;nodejs;REST APIs
+S056,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company E,Software,Hyderabad,Telangana,775000,1075000,annual,INR,4,6,Full-time,Onsite,2026-11-21,,REST APIs;React;SQL
+S057,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company A,Software,Mumbai,Maharashtra,775000,1075000,annual,INR,4,6,Full-time,,2026-11-03,,SQL;JavaScript;React
+S058,Data Analyst,Sample listing for a Data Analyst.,Sample Company F,Software,Bangalore,Karnataka,,,,,5,7,Contract,,2026-11-22,,powerbi;SQL;Excel
+S059,Data Analyst,Sample listing for a Data Analyst.,Sample Company D,Software,Bangalore,Karnataka,,,,,0,2,Full-time,,2026-10-09,,SQL;Python;powerbi;Statistics;Excel
+S060,Data Analyst,Sample listing for a Data Analyst.,Sample Company A,Software,Pune,Maharashtra,875000,1175000,annual,INR,4,6,Internship,Hybrid,2026-11-02,,powerbi;Statistics;Excel
+S061,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company B,Software,Pune,Maharashtra,750000,1050000,annual,INR,4,6,Full-time,Hybrid,2026-11-07,,React;nodejs;SQL;JavaScript;REST APIs
+S062,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company B,Software,Mumbai,Maharashtra,400000,700000,annual,INR,0,2,Full-time,Remote,2026-11-03,,JavaScript;REST APIs;nodejs;React
+S063,Data Analyst,Sample listing for a Data Analyst.,Sample Company D,Software,Mumbai,Maharashtra,375000,675000,annual,INR,0,2,Full-time,,2026-10-11,,powerbi;SQL;Statistics;Python
+S064,Data Analyst,Sample listing for a Data Analyst.,Sample Company B,Software,Mumbai,Maharashtra,450000,750000,annual,INR,0,2,Full-time,Onsite,2026-10-24,,powerbi;SQL;Python;Statistics;Excel
+S065,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company E,Software,Hyderabad,Telangana,600000,900000,annual,INR,2,4,Full-time,Remote,2026-10-27,,React;JavaScript;SQL;nodejs;REST APIs
+S066,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company H,Software,Pune,Maharashtra,,,,,3,5,Full-time,Remote,2026-11-27,,JavaScript;SQL;nodejs;React
+S067,Java Developer,Sample listing for a Java Developer.,Sample Company D,Software,Bangalore,Karnataka,775000,1075000,annual,INR,4,6,Full-time,Hybrid,2026-10-14,,REST;SQL;Git;Java
+S068,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company D,Software,Pune,Maharashtra,725000,1025000,annual,INR,3,5,Full-time,,2026-11-23,,React;REST APIs;nodejs;SQL
+S069,Data Analyst,Sample listing for a Data Analyst.,Sample Company E,Software,Bangalore,Karnataka,450000,750000,annual,INR,1,3,Full-time,Onsite,2026-11-07,,Python;SQL;Statistics;Excel;powerbi
+S070,Data Analyst,Sample listing for a Data Analyst.,Sample Company G,Software,Bangalore,Karnataka,475000,775000,annual,INR,1,3,Full-time,Hybrid,2026-10-21,,Statistics;Python;powerbi;SQL
+S071,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company E,Software,Mumbai,Maharashtra,325000,625000,annual,INR,0,2,Full-time,Remote,2026-10-07,,SQL;JavaScript;React
+S072,Java Developer,Sample listing for a Java Developer.,Sample Company A,Software,Bangalore,Karnataka,425000,725000,annual,INR,0,2,Full-time,Onsite,2026-10-02,,REST;SQL;Git
+S073,Data Analyst,Sample listing for a Data Analyst.,Sample Company G,Software,Hyderabad,Telangana,400000,700000,annual,INR,1,3,Contract,Onsite,2026-10-20,,SQL;Python;Statistics;powerbi
+S074,Data Analyst,Sample listing for a Data Analyst.,Sample Company C,Software,Pune,Maharashtra,,,,,1,3,Contract,Remote,2026-10-13,,powerbi;SQL;Python;Statistics;Excel
+S075,Java Developer,Sample listing for a Java Developer.,Sample Company G,Software,Hyderabad,Telangana,700000,1000000,annual,INR,3,5,Full-time,Remote,2026-11-21,,Java;SQL;REST;springboot
+S076,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company B,Software,Mumbai,Maharashtra,950000,1250000,annual,INR,5,7,Full-time,,2026-11-15,,SQL;nodejs;REST APIs
+S077,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company C,Software,Bangalore,Karnataka,300000,600000,annual,INR,0,2,Full-time,Onsite,2026-10-17,,SQL;React;JavaScript;nodejs;REST APIs
+S078,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company H,Software,Pune,Maharashtra,450000,750000,annual,INR,0,2,Full-time,Remote,2026-11-03,,JavaScript;nodejs;React
+S079,Java Developer,Sample listing for a Java Developer.,Sample Company G,Software,Bangalore,Karnataka,875000,1175000,annual,INR,5,7,Internship,Hybrid,2026-11-12,,springboot;REST;Java;SQL;Git
+S080,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company E,Software,Bangalore,Karnataka,475000,775000,annual,INR,1,3,Contract,,2026-11-19,,React;JavaScript;REST APIs;nodejs;SQL
+S081,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company H,Software,Mumbai,Maharashtra,725000,1025000,annual,INR,3,5,Full-time,,2026-11-27,,nodejs;React;SQL;REST APIs
+S082,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company A,Software,Mumbai,Maharashtra,625000,925000,annual,INR,3,5,Full-time,Hybrid,2026-10-24,,SQL;JavaScript;React;nodejs
+S083,Data Analyst,Sample listing for a Data Analyst.,Sample Company B,Software,Pune,Maharashtra,450000,750000,annual,INR,0,2,Full-time,Hybrid,2026-11-10,,SQL;Statistics;Excel
+S084,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company H,Software,Bangalore,Karnataka,425000,725000,annual,INR,0,2,Full-time,Onsite,2026-11-07,,nodejs;JavaScript;SQL;REST APIs
+S085,Java Developer,Sample listing for a Java Developer.,Sample Company C,Software,Hyderabad,Telangana,775000,1075000,annual,INR,4,6,Contract,Onsite,2026-11-13,,springboot;Git;REST
+S086,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company F,Software,Hyderabad,Telangana,300000,600000,annual,INR,0,2,Full-time,,2026-11-19,,SQL;React;nodejs;JavaScript
+S087,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company E,Software,Hyderabad,Telangana,525000,825000,annual,INR,2,4,Full-time,Onsite,2026-10-24,,REST APIs;React;nodejs
+S088,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company H,Software,Bangalore,Karnataka,500000,800000,annual,INR,1,3,Full-time,Remote,2026-10-02,,SQL;JavaScript;React;REST APIs
+S089,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company D,Software,Hyderabad,Telangana,525000,825000,annual,INR,2,4,Full-time,,2026-10-05,,nodejs;SQL;JavaScript;REST APIs;React
+S090,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company E,Software,Bangalore,Karnataka,850000,1150000,annual,INR,5,7,Full-time,Remote,2026-11-20,,nodejs;JavaScript;REST APIs
+S091,Java Developer,Sample listing for a Java Developer.,Sample Company A,Software,Mumbai,Maharashtra,875000,1175000,annual,INR,4,6,Full-time,Hybrid,2026-10-06,,Java;Git;SQL
+S092,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company C,Software,Pune,Maharashtra,375000,675000,annual,INR,0,2,Internship,Onsite,2026-10-10,,REST APIs;SQL;JavaScript
+S093,Java Developer,Sample listing for a Java Developer.,Sample Company H,Software,Pune,Maharashtra,,,,,5,7,Full-time,,2026-10-08,,REST;Git;SQL
+S094,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company E,Software,Hyderabad,Telangana,400000,700000,annual,INR,1,3,Contract,Hybrid,2026-10-17,,JavaScript;React;nodejs;REST APIs;SQL
+S095,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company G,Software,Bangalore,Karnataka,,,,,2,4,Full-time,Hybrid,2026-11-28,,nodejs;JavaScript;React
+S096,Java Developer,Sample listing for a Java Developer.,Sample Company B,Software,Mumbai,Maharashtra,,,,,3,5,Internship,Hybrid,2026-10-02,,springboot;SQL;Java;Git
+S097,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company C,Software,Pune,Maharashtra,350000,650000,annual,INR,0,2,Contract,Remote,2026-10-24,,React;REST APIs;SQL
+S098,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company D,Software,Pune,Maharashtra,825000,1125000,annual,INR,4,6,Full-time,Remote,2026-10-28,,React;SQL;REST APIs;JavaScript;nodejs
+S099,Java Developer,Sample listing for a Java Developer.,Sample Company F,Software,Pune,Maharashtra,900000,1200000,annual,INR,5,7,Full-time,,2026-11-01,,Java;springboot;REST
+S100,Data Analyst,Sample listing for a Data Analyst.,Sample Company G,Software,Hyderabad,Telangana,,,,,2,4,Full-time,,2026-10-12,,Excel;powerbi;Python;SQL
+S101,Data Analyst,Sample listing for a Data Analyst.,Sample Company G,Software,Pune,Maharashtra,,,,,4,6,Full-time,Hybrid,2026-11-25,,Statistics;Excel;SQL
+S102,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company C,Software,Pune,Maharashtra,675000,975000,annual,INR,2,4,Full-time,Hybrid,2026-10-16,,nodejs;SQL;JavaScript;REST APIs;React
+S103,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company B,Software,Pune,Maharashtra,825000,1125000,annual,INR,5,7,Full-time,,2026-10-14,,REST APIs;React;JavaScript;nodejs;SQL
+S104,Java Developer,Sample listing for a Java Developer.,Sample Company H,Software,Pune,Maharashtra,575000,875000,annual,INR,2,4,Full-time,Remote,2026-11-19,,Git;springboot;REST;Java
+S105,Data Analyst,Sample listing for a Data Analyst.,Sample Company H,Software,Bangalore,Karnataka,725000,1025000,annual,INR,3,5,Contract,Hybrid,2026-10-09,,Excel;Python;SQL;powerbi
+S106,Data Analyst,Sample listing for a Data Analyst.,Sample Company D,Software,Bangalore,Karnataka,,,,,5,7,Full-time,Remote,2026-10-22,,Excel;Statistics;SQL;powerbi;Python
+S107,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company B,Software,Bangalore,Karnataka,,,,,3,5,Contract,Remote,2026-11-07,,JavaScript;SQL;nodejs;React
+S108,Data Analyst,Sample listing for a Data Analyst.,Sample Company C,Software,Mumbai,Maharashtra,300000,600000,annual,INR,0,2,Full-time,,2026-10-24,,Python;Excel;Statistics;SQL
+S109,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company H,Software,Mumbai,Maharashtra,,,,,5,7,Full-time,Onsite,2026-11-21,,REST APIs;nodejs;JavaScript;React;SQL
+S110,Java Developer,Sample listing for a Java Developer.,Sample Company A,Software,Pune,Maharashtra,,,,,3,5,Internship,,2026-10-21,,springboot;SQL;Git;REST;Java
+S111,Data Analyst,Sample listing for a Data Analyst.,Sample Company D,Software,Pune,Maharashtra,,,,,3,5,Full-time,Hybrid,2026-11-04,,SQL;Excel;powerbi
+S112,Java Developer,Sample listing for a Java Developer.,Sample Company H,Software,Mumbai,Maharashtra,,,,,4,6,Full-time,Hybrid,2026-11-17,,Java;SQL;REST;springboot;Git
+S113,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company G,Software,Hyderabad,Telangana,800000,1100000,annual,INR,5,7,Full-time,Onsite,2026-11-04,,SQL;React;REST APIs;JavaScript
+S114,Full Stack Developer,Sample listing for a Full Stack Developer.,Sample Company C,Software,Hyderabad,Telangana,,,,,5,7,Full-time,Hybrid,2026-11-21,,nodejs;SQL;REST APIs;React;JavaScript
+S115,Java Developer,Sample listing for a Java Developer.,Sample Company H,Software,Bangalore,Karnataka,525000,825000,annual,INR,1,3,Full-time,Hybrid,2026-11-23,,REST;SQL;Git;Java
+S116,Data Analyst,Sample listing for a Data Analyst.,Sample Company H,Software,Hyderabad,Telangana,650000,950000,annual,INR,3,5,Full-time,,2026-10-22,,Excel;Statistics;SQL;Python;powerbi
+S117,Data Analyst,Sample listing for a Data Analyst.,Sample Company A,Software,Bangalore,Karnataka,650000,950000,annual,INR,2,4,Full-time,Remote,2026-11-09,,Excel;Python;Statistics;powerbi;SQL
+S118,Java Developer,Sample listing for a Java Developer.,Sample Company D,Software,Pune,Maharashtra,,,,,4,6,Full-time,Hybrid,2026-10-22,,REST;SQL;Java
+S119,Java Developer,Sample listing for a Java Developer.,Sample Company E,Software,Hyderabad,Telangana,575000,875000,annual,INR,1,3,Full-time,Hybrid,2026-10-16,,Java;REST;SQL;Git;springboot
+S120,Data Analyst,Sample listing for a Data Analyst.,Sample Company C,Software,Pune,Maharashtra,,,,,3,5,Full-time,,2026-11-22,,powerbi;Python;Statistics;SQL;Excel
